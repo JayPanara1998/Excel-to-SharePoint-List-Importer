@@ -1,0 +1,82 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.popup-container {
+  background: white;
+  border: 2px solid;/* Replace with your primary color */
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  width: 570px;
+}
+
+.popup-close {
+  background: none;
+  border: 1px solid;
+  font-size: 20px;
+  font-weight: bold;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  padding: 1px 10px;
+  cursor: pointer;
+  color: black;
+}
+
+.popup-icon {
+  height: 80px;
+  width: 80px;
+  border-radius: 100%;
+  background: white;
+  position: absolute;
+  top: -16%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+h3 {
+  margin-top: 32px;
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.popup-message {
+  font-size: 14px;
+  color: #333;
+}
+
+.popup-message strong {
+  font-size: 20px;
+}
+
+.popup-message li {
+  font-family: Arial, sans-serif; // Set a basic sans-serif font for the body
+}
+
+.popup-message button {
+  margin-top: 6px;
+  margin-left: 300px;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+  background-color: #ffc107;
+  cursor: pointer !important;
+  font-weight: 500;
+  width: 82px;
+  color: black;
+}

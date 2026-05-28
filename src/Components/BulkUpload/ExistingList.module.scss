@@ -1,0 +1,387 @@
+// VARIABLES
+// ------------------------------
+// Colors used throughout the design for consistency
+$primary-color: #ffc107; // Primary button color (yellow)
+$focus-color: #0078d4; // Focus state color for inputs (blue)
+$border-color: #ccc; // Standard border color (light gray)
+$light-background: #f9f9f9; // Background color for main container
+$gray-text: #6f6f6f; // Text color for information message
+$header-bg: #f2f2f2; // Background color for table headers
+$font-weight-medium: 500;
+
+
+/* Container styling */
+.dropdowncontainer {
+  font-family: Arial, sans-serif;
+  padding: 40px 38px 0px;
+  //max-width: 400px;
+  margin: 0 auto;
+  background-color: white;
+  padding-bottom: 20px;
+  border: 1px solid black;
+  // box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+.dropdownheader {
+  font-size: 33px;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Dropdown select styling */
+.dropdownselect {
+  width: 50%;
+  padding: 7px;
+  font-size: 14px;
+  border: 1px solid black;
+  background-color: #fff;
+}
+
+.dropdownselect:focus {
+  border-color: black;
+}
+
+/* Selected text styling */
+.dropdownselected {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #0078d4;
+  text-align: center;
+}
+
+
+.fileuploadcontainer {
+  margin-top: 20px;
+  //text-align: center;
+}
+
+.fileinput {
+  margin-top: 10px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+// .tablecontainer {
+//   margin-top: 20px;
+//   overflow-x: auto;
+//   overflow-y: auto;
+//   max-height: 500px;
+// }
+
+// .datatable {
+//   width: 100%;
+//   border-collapse: collapse;
+//   margin: 20px 0;
+//   font-size: 14px; // Standardized font size
+//   text-align: left;
+// }
+
+// .datatable th,
+// .datatable td {
+//   border: 1px solid #ddd;
+//   padding: 8px;
+// }
+
+// .datatable th {
+//   background-color: $header-bg; // Standardized header background
+//   position: relative; // For potential future additions like sort icons
+//   user-select: none; // Prevent text selection on headers
+//   font-weight: $font-weight-medium + 100; // 600 (original had 600)
+//   font-size: 15px !important;
+// }
+
+/* Styles for the popup container */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Transparent black overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  /* Ensure it appears on top of everything */
+}
+
+/* Styles for the popup content */
+.popupContent {
+  background-color: white;
+  /* White background */
+  padding: 20px;
+  border: 2px solid;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* Slight shadow for depth */
+  width: 570px;
+  max-width: 90%;
+  text-align: center;
+}
+
+/* Styles for the popup header */
+.popupContent h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+  color: #333;
+}
+
+/* Styles for the popup message */
+.popupContent p {
+  margin: 10px 0 20px;
+  color: #666;
+  font-size: 1em;
+}
+
+/* Styles for the close button */
+.popupContent button {
+  padding: 7px 15px;
+  font-size: 1em;
+  color: black;
+  background-color: white;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.popupContent button:hover {
+  background-color: black;
+  color: white;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popupcontent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.closebutton {
+  background-color: #0078d4;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.closebutton:hover {
+  background-color: #005a9e;
+}
+
+
+
+
+
+.submitbtn {
+  display: flex;
+  justify-content: end;
+  margin-top: 14px;
+}
+
+.submitButton {
+  display: flex;
+  justify-content: center;
+  border: 1px solid black;
+  padding: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  width: 80px;
+  font-family: inherit;
+}
+
+.submitButton:hover {
+  background-color: black;
+  color: white;
+}
+
+.existTitle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+
+.existTitle {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+
+
+  // Styling for the button inside existTitle
+  button {
+    border-radius: 5px;
+    border: none;
+    // padding: 5px;
+    background-color: $light-background;
+    cursor: pointer;
+    font-weight: 500;
+    border: none;
+    position: relative;
+
+    // Styling for the anchor tag inside the button (if present)
+    a {
+      text-decoration: none; // Remove underline from links
+      color: black; // Set text color to black
+      font-weight: 500; // Set font weight to match the button
+    }
+  }
+
+  button img {
+    border: 1px solid black;
+    height: 32px;
+    width: 50px;
+    padding: 3px;
+    transition: opacity 0.3s ease;
+  }
+
+  button .hoverimg {
+    opacity: 0;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+
+  button:hover .hoverimg {
+    opacity: 1;
+    background: black;
+  }
+
+  button:hover .defaultimg {
+    opacity: 0;
+  }
+}
+
+
+
+
+
+.listDetails {
+  margin: 20px 0;
+  padding: 8px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+  h3 {
+    color: #333;
+    font-size: 1.1em;
+    margin: 0;
+  }
+
+  p {
+    color: #666;
+    font-size: 15px;
+    margin: 0;
+
+    strong {
+      color: #333;
+    }
+  }
+}
+
+.progressStatus {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  text-align: center;
+
+  p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+
+    &:first-child {
+      color: #333;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  }
+}
+
+.listSelect {
+  position: relative;
+}
+
+.listSelect button {
+  border: 1px solid #000 !important;
+  margin-left: 15px;
+  padding: 7px 15px;
+  position: absolute;
+  top: 0px;
+  font-size: 14px;
+  background: white;
+  color: black;
+}
+
+.listSelect button:hover {
+  background-color: black;
+  color: white;
+}
+
+.searchBox {
+  margin-bottom: 1rem;
+  position: absolute;
+  top: 32%;
+  right: 10%;
+
+  label {
+    margin-right: 0.5rem;
+    font-weight: bold;
+  }
+}
+
+.searchInput {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  //border-radius: 4px;
+  width: 180px !important;
+}
+.submitbtn{
+      border: 1px solid #000 !important;
+    margin-left: 15px;
+    padding: 7px 15px;
+    // position: absolute;
+    top: 0px;
+    font-size: 14px;
+    background: white;
+    color: black;
+}
+.statusInfo {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  
+  p {
+    margin: 5px 0;
+    color: #666;
+    
+    &:first-child {
+      font-weight: bold;
+      color: #333;
+    }
+  }
+}

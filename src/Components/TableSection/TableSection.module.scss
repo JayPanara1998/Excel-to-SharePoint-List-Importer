@@ -1,0 +1,151 @@
+/* General Table Container */
+.tableContainer {
+  margin-top: 20px;
+  overflow-x: auto;
+  width: 100%;
+  height: 500px;
+}
+
+.verticalTableWrapper {
+  margin-bottom: 20px;
+}
+
+/* Vertical Table */
+.verticalTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.verticalTable th,
+.verticalTable td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: left;
+}
+
+/* Data Table */
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #000;
+}
+
+.dataTable th {
+  background-color: #fff;
+  font-weight: bold;
+}
+
+.dataTable tr:nth-child(even) {
+  background-color: #fff;
+}
+
+.dataTable tr:hover {
+  background-color: #f1f1f1;
+}
+
+.dataTable td {
+  word-wrap: break-word;
+  max-width: 200px;
+}
+
+.dataTable caption {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+/* Unique ID Column */
+.verticalTable .uniqueID,
+.uniqueID {
+  text-align: center;
+  font-weight: bold;
+  background-color: #fff;
+  color: #333;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Centered Radio Button Cell */
+.verticalTable tbody .radioCenter {
+  text-align: center;
+}
+
+/* Info Icons */
+.infoIconID,
+.infoIconCT,
+.listinfo {
+  margin-left: 8px;
+  font-size: 10px;
+  background-color: #0078d4;
+  color: white;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 700;
+  position: relative;
+  margin-top: 3px;
+}
+
+/* Tooltip */
+.infoIconID:hover::after,
+.infoIconCT:hover::after,
+.listinfo:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -260%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(51, 51, 51, 0.9);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/* Column Types */
+.columnType {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Info Message */
+.infomessage {
+  margin-top: 2px;
+  display: flex;
+  font-size: 12px;
+  color: #6f6f6f;
+}
+
+.infoicon {
+  margin-right: 15px;
+  width: 5px;
+  height: 5px;
+}
+
+/* Clean horizontal rule */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+  margin: 20px 0;
+}

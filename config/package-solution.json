@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Excel-to-SharePoint-List-Importer",
+    "id": "f0b9ddf8-74e3-4cfa-bbde-638b473fad0f",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Reality Tech Inc.",
+      "websiteUrl": "https://reality-tech.com/",
+      "privacyUrl": "https://reality-tech.com/privacy-statement-for-excel-to-sharepoint-list-importer/",
+      "termsOfUseUrl": "https://reality-tech.com/terms-of-use-for-excel-to-sharepoint-list-importer/",
+      "mpnId": "6808873"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Import Excel or CSV data directly into SharePoint lists quickly and securely with Excel to SharePoint List Importer"
+      },
+      "longDescription": {
+        "default": "Seamlessly import Excel or CSV data into SharePoint lists with column mapping and data validation. Runs entirely within your Microsoft 365 environment using a SharePoint Framework (SPFx) WebPart."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Excel-to-SharePoint-List-Importer",
+        "description": "Seamlessly import Excel or CSV data into SharePoint lists with column mapping and data validation. Runs entirely within your Microsoft 365 environment using a SharePoint Framework (SPFx) WebPart.",
+        "id": "e2006d5f-996f-4714-a814-fafb142c6662",
+        "version": "1.0.0.1"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/excel-to-sharepoint-list-importer.sppkg"
+  }
+}

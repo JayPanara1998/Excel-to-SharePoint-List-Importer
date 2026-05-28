@@ -1,0 +1,88 @@
+// ------------------------------
+// VARIABLES
+// ------------------------------
+// Colors used throughout the design for consistency
+$primary-color: #ffc107; // Primary button color (yellow)
+$focus-color: #0078d4; // Focus state color for inputs (blue)
+$border-color: #ccc; // Standard border color (light gray)
+$light-background: #f9f9f9; // Background color for main container
+$gray-text: #6f6f6f; // Text color for information message
+$header-bg: #f2f2f2; // Background color for table headers
+
+// ------------------------------
+// BACK & SUBMIT BUTTONS
+// ------------------------------
+.backSubmitbtn {
+    display: flex; // Use flexbox to align buttons side by side
+    justify-content: space-between; // Place buttons at opposite ends of the container
+    margin-bottom: 10px;
+  }
+  
+  .backBtn {
+    display: flex;
+    justify-content: start;
+    position: relative;
+    button {
+      border-radius: 5px;
+      border: 1px solid black;
+      padding: 5px;
+      background-color: #fff;
+      cursor: pointer;
+      font-weight: 500;
+      width: 80px;
+    }
+    a {
+      text-decoration: none; // Remove underline from links
+      color: black; // Set text color to black
+      font-weight: 500; // Set font weight to match the button
+    }
+    
+  }
+  .backBtn img {
+    border: 1px solid black;
+    height: 32px;
+    width: 66px;
+    padding: 3px;
+    transition: opacity 0.3s ease;
+  }
+   
+  .backBtn .hoverimg {
+    opacity: 0;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+
+  .backBtn:hover .hoverimg {
+    opacity: 1;
+    background: black;
+  }
+  
+  .backBtn:hover .defaultimg {
+    opacity: 0;
+  }
+  .validateBtn {
+    display: flex;
+    justify-content: start;
+    height: 32px;
+    button {
+      border: 1px solid black;
+      padding: 5px;
+      background-color: #fff;
+      cursor: pointer;
+      font-weight: 500;
+      width: 70px;
+    }
+    a {
+      text-decoration: none; // Remove underline from links
+      color: black; // Set text color to black
+      font-weight: 500; // Set font weight to match the button
+    }
+    
+  }
+
+
+   .validateBtn button:hover{
+    background-color: black;
+    color: white;
+  }

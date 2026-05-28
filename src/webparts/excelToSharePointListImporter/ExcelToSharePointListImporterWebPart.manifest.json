@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "86dedd11-be06-41a1-8cfa-75f55b9cfe2e",
+  "alias": "ExcelToSharePointListImporterWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Excel-to-SharePoint-List-Importer" },
+    "description": { "default": "Seamlessly import Excel or CSV data into SharePoint lists with column mapping and data validation. Runs entirely within your Microsoft 365 environment using a SharePoint Framework (SPFx) WebPart."},
+    "iconImageUrl": "./assets/ExcelToSharePointListImporterLogo.png",
+    "properties": {
+      "description": "Excel-to-SharePoint-List-Importer"
+    }
+  }]
+}
